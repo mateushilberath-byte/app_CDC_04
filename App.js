@@ -1,20 +1,19 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import React from 'react';
+import { View } from 'react-native';
+import { style } from './src/stylesheet/style';
+import Cabeca from './src/Cabeca';
+import Conteudo from './src/Conteudo';
 
-export default function App() {
+function App() {
+  let author = "Mateus Hilberath Costa";
+  let date = "10/04/2026";
+
   return (
-    <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
+    <View id='background' style={style.back}>
+      <Cabeca/>
+      <Conteudo/>
     </View>
   );
 }
 
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
+export default App;
